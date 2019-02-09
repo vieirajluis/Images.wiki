@@ -1,3 +1,2 @@
 Welcome to the Images wiki!
-
-![Luis Vieira](https://www.linkedin.com/in/joaoluisvieira/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BwYdFEgnfSHSMvTW4%2FpsNEA%3D%3D&licu=urn%3Ali%3Acontrol%3Ad_flagship3_feed-identity_profile_photo)
+![Luis Vieira](https://avatars0.githubusercontent.com/u/20665456?s=400&u=931b3b7545ac034f78a3129124f60b2ba7ccd100&v=4)
